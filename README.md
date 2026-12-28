@@ -6,7 +6,7 @@
 <!-- Typing SVG Dynamic Subtitle -->
 <div align="center">
   <a href="https://github.com/xkitme">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&multiline=false&width=720&height=48&lines=Hi%2C+I%27m+xkitme+%C2%B7+%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF+xkitme;Crafting+Desktop+Apps+%26+Immersive+Experiences;Windows+%E6%A1%8C%E9%9D%A2%E5%B7%A5%E5%85%B7+%C2%B7+Minecraft+Mod+%C2%B7+AI+Agent+%E6%8E%A2%E7%B4%A2%E4%B8%AD;Code+with+curiosity%2C+build+what+feels+alive." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&multiline=false&width=720&height=48&lines=Hi%2C+I%27m+xkitme;Crafting+Desktop+Apps+%26+Immersive+Experiences;Desktop+Tools+%C2%B7+Minecraft+Mods+%C2%B7+AI+Agents;Code+with+curiosity%2C+build+what+feels+alive." alt="Typing SVG" />
   </a>
 </div>
 
@@ -16,19 +16,28 @@
 
 ---
 
-### ✨ About Me · 关于我
+### ✨ 关于我
 
-> **Building playful, thoughtful desktop apps, Minecraft mods, and AI-powered tools — drawn to clean interfaces and immersive experiences.**
->
 > 独立构建有趣、有温度的 **Windows 桌面应用**、**Minecraft 模组** 与 **AI 小工具**，偏爱兼具实用性与沉浸感的交互体验。
 
-- 🔭 **Currently exploring · 近期在看**：AI Agents、桌面端交互体验（TypeScript / Electron）与沉浸式音视频/歌词视觉
-- 🛠️ **Building · 折腾过**：[JotFrame](https://github.com/xkitme/JotFrame)（漫画手账风桌面备忘与 AI 规划小组件）、[x²k点歌](https://github.com/xkitme/x2k_MusicMC)（Minecraft Fabric 联机点歌 Mod）
-- ⚡ **Vibe · 关键词**：`Keep it clean` · `Stay curious` · `Make it fun`
+- 🔭 **近期探索**：AI Agent、桌面端交互体验（TypeScript / Electron）与沉浸式音视频视觉
+- 🛠️ **代表项目**：[JotFrame](https://github.com/xkitme/JotFrame)（漫画手账风桌面备忘与 AI 规划小组件）、[x²k点歌](https://github.com/xkitme/x2k_MusicMC)（Minecraft Fabric 联机点歌模组）
+- ⚡ **个人信条**：保持简洁 · 保持好奇 · 享受创造
+
+<details>
+<summary>English</summary>
+
+> Building playful, thoughtful desktop apps, Minecraft mods, and AI-powered tools — drawn to clean interfaces and immersive experiences.
+
+- 🔭 **Exploring**: AI Agents, desktop UX (TypeScript / Electron), and audio-visual experiences
+- 🛠️ **Projects**: [JotFrame](https://github.com/xkitme/JotFrame) (minimalist Windows desktop widget with AI planning), [x²k点歌](https://github.com/xkitme/x2k_MusicMC) (Minecraft Fabric sync music mod)
+- ⚡ **Vibe**: Keep it clean · Stay curious · Make it fun
+
+</details>
 
 ---
 
-### 📊 GitHub Stats · 动态数据
+### 📊 统计数据
 
 <div align="center">
   <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=xkitme&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1" alt="xkitme's GitHub Stats" />
@@ -41,7 +50,7 @@
 
 ---
 
-### 📈 Contribution & Snake · 贡献图与动效
+### 📈 贡献与动效
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=xkitme&theme=tokyo-night&bg_color=0d1117&color=38bdf8&line=818cf8&point=22d3ee&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph" />
