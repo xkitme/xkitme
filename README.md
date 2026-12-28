@@ -16,28 +16,17 @@
 
 ---
 
-### ✨ 关于我
-
-> 独立构建有趣、有温度的 **Windows 桌面应用**、**Minecraft 模组** 与 **AI 小工具**，偏爱兼具实用性与沉浸感的交互体验。
-
-- 🔭 **近期探索**：AI Agent、桌面端交互体验（TypeScript / Electron）与沉浸式音视频视觉
-- 🛠️ **代表项目**：[JotFrame](https://github.com/xkitme/JotFrame)（漫画手账风桌面备忘与 AI 规划小组件）、[x²k点歌](https://github.com/xkitme/x2k_MusicMC)（Minecraft Fabric 联机点歌模组）
-- ⚡ **个人信条**：保持简洁 · 保持好奇 · 享受创造
-
-<details>
-<summary>English</summary>
+### About Me
 
 > Building playful, thoughtful desktop apps, Minecraft mods, and AI-powered tools — drawn to clean interfaces and immersive experiences.
 
-- 🔭 **Exploring**: AI Agents, desktop UX (TypeScript / Electron), and audio-visual experiences
-- 🛠️ **Projects**: [JotFrame](https://github.com/xkitme/JotFrame) (minimalist Windows desktop widget with AI planning), [x²k点歌](https://github.com/xkitme/x2k_MusicMC) (Minecraft Fabric sync music mod)
-- ⚡ **Vibe**: Keep it clean · Stay curious · Make it fun
-
-</details>
+- **Currently exploring:** AI Agents, desktop UX (TypeScript / Electron), and audio-visual experiences
+- **Featured projects:** [JotFrame](https://github.com/xkitme/JotFrame) (minimalist Windows desktop widget with AI planning), [x2k_MusicMC](https://github.com/xkitme/x2k_MusicMC) (Minecraft Fabric sync music mod)
+- **Focus:** Keep it clean · Stay curious · Make it fun
 
 ---
 
-### 📊 统计数据
+### GitHub Stats
 
 <div align="center">
   <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=xkitme&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1" alt="xkitme's GitHub Stats" />
@@ -50,7 +39,7 @@
 
 ---
 
-### 📈 贡献与动效
+### Contribution & Snake
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=xkitme&theme=tokyo-night&bg_color=0d1117&color=38bdf8&line=818cf8&point=22d3ee&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph" />
